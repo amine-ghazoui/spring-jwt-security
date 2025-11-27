@@ -1,0 +1,4 @@
+package org.ghazoui.authentificationjwt.service;
+
+public class JwtService {
+}
