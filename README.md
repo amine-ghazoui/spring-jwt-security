@@ -1,11 +1,11 @@
-# 🔐 Spring Boot JWT Authentication
+#  Spring Boot JWT Authentication
 
 Une API REST simple avec authentification JWT utilisant Spring Boot et Spring Security.
 
 
 L'application démarre sur `http://localhost:8080`
 
-## 🔑 Utilisateurs de test
+##  Utilisateurs de test
 
 | Username | Password | Rôle |
 |----------|----------|------|
@@ -14,7 +14,7 @@ L'application démarre sur `http://localhost:8080`
 
 ## 📡 Endpoints
 
-### 1️⃣ Login (Obtenir un token)
+### 1️ Login (Obtenir un token)
 
 ```http
 POST http://localhost:8080/api/auth/login
@@ -33,7 +33,7 @@ Content-Type: application/json
 }
 ```
 
-### 2️⃣ Endpoint protégé
+### 2️ Endpoint protégé
 
 ```http
 GET http://localhost:8080/api/hello
@@ -47,7 +47,7 @@ Authorization: Bearer <votre_token>
 }
 ```
 
-## 🧪 Test avec cURL
+##  Test avec cURL
 
 ```bash
 # 1. Se connecter
@@ -60,14 +60,14 @@ curl http://localhost:8080/api/hello \
   -H "Authorization: Bearer <votre_token>"
 ```
 
-## 🛠️ Technologies utilisées
+##  Technologies utilisées
 
 - **Spring Boot 3.x**
 - **Spring Security**
 - **JWT (jjwt 0.11.5)**
 - **Maven**
 
-## 📂 Structure du projet
+##  Structure du projet
 
 ```
 src/main/java/
