@@ -12,7 +12,7 @@ L'application démarre sur `http://localhost:8080`
 | user | password | USER |
 | admin | admin123 | ADMIN |
 
-## 📡 Endpoints
+##  Endpoints
 
 ### 1️ Login (Obtenir un token)
 
